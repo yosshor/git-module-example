@@ -1,0 +1,6 @@
+[submodule "ExternalModels/PythonModel"]
+	path = ExternalModels/PythonModel
+	url = git@github.com:yosshor/airflow-dashboard.git
+[submodule "frontend/ExternalModels/PythonModel"]
+	path = frontend/ExternalModels/PythonModel
+	url = git@github.com:yosshor/airflow-dashboard.git
